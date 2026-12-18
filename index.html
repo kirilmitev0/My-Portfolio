@@ -1,104 +1,131 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <title>My Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kiril Mitev | SEO Specialist &amp; WordPress Developer in Basel</title>
+<meta name="description" content="Kiril Mitev is an SEO specialist and WordPress developer in Basel, Switzerland. Technical SEO, on-page optimization, link building, reporting in GA4 and Search Console, and custom WordPress websites.">
+<meta property="og:title" content="Kiril Mitev | SEO Specialist &amp; WordPress Developer">
+<meta property="og:description" content="Technical SEO and custom WordPress websites. Based in Basel, Switzerland.">
+<meta property="og:type" content="website">
+<style>
+:root{--bg:#fafaf7;--ink:#1c1f23;--muted:#5d646c;--line:#e3e2dc;--accent:#1f5f4a;--card:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+a{color:var(--accent)}
+.wrap{max-width:880px;margin:0 auto;padding:0 24px}
+header.nav{position:sticky;top:0;background:rgba(250,250,247,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:5}
+header.nav .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+header.nav a.brand{font-weight:700;color:var(--ink);text-decoration:none}
+nav a{margin-left:20px;color:var(--muted);text-decoration:none;font-size:.95rem}
+nav a:hover{color:var(--accent)}
+.hero{padding:72px 0 48px;display:grid;grid-template-columns:1fr 200px;gap:40px;align-items:center}
+.hero img{width:200px;height:200px;border-radius:50%;object-fit:cover;border:1px solid var(--line)}
+.eyebrow{color:var(--accent);font-weight:600;font-size:.9rem;letter-spacing:.04em;text-transform:uppercase;margin:0 0 8px}
+h1{font-size:2.4rem;line-height:1.15;margin:0 0 14px}
+.lead{font-size:1.1rem;color:var(--muted);margin:0 0 24px;max-width:36em}
+.btns a{display:inline-block;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:600;margin:0 10px 10px 0;border:1px solid var(--accent)}
+.btn-p{background:var(--accent);color:#fff}
+.btn-s{color:var(--accent)}
+section{padding:48px 0;border-top:1px solid var(--line)}
+h2{font-size:1.5rem;margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.card h3{margin:0 0 8px;font-size:1.05rem}
+.card ul{margin:0;padding-left:18px;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tags span{background:#eef3f0;color:var(--accent);padding:4px 12px;border-radius:999px;font-size:.88rem}
+.project h3{font-size:1.25rem;margin:0 0 6px}
+.meta{color:var(--muted);font-size:.92rem;margin:0 0 14px}
+.project ul{padding-left:20px;margin:12px 0}
+.tl{list-style:none;padding:0;margin:0}
+.tl li{padding:14px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.tl li:last-child{border:0}
+.tl small{color:var(--muted)}
+footer{padding:32px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+@media(max-width:640px){.hero{grid-template-columns:1fr;padding-top:40px}.hero img{width:140px;height:140px;order:-1}h1{font-size:1.9rem}nav a{margin-left:12px}}
+</style>
 </head>
 <body>
-    <!-- Navbar -->
-    <header>
-        <nav class="navbar">
-            <div class="logo">
-                <a href="#">My Portfolio</a>
-            </div>
-            <div class="menu">
-                <ul>
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#about">About Me</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </div>
-            <div class="burger">
-                <div></div>
-                <div></div>
-                <div></div>
-            </div>
-        </nav>
-    </header>
+<header class="nav"><div class="wrap">
+<a class="brand" href="#home">Kiril Mitev</a>
+<nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#contact">Contact</a></nav>
+</div></header>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <h1><span id="type-text"></span></h1>
-            <h2>Front-End Developer</h2>
-        </div>
-    </section>
+<main>
+<div class="wrap" id="home">
+<div class="hero">
+<div>
+<p class="eyebrow">Basel, Switzerland</p>
+<h1>SEO Specialist &amp; WordPress Developer</h1>
+<p class="lead">I find technical SEO problems and fix them myself. I build custom WordPress websites, optimize them for search and report results in GA4 and Search Console.</p>
+<div class="btns">
+<a class="btn-p" href="Kiril_Mitev_CV.pdf">Download CV</a>
+<a class="btn-s" href="#contact">Get in touch</a>
+</div>
+</div>
+<img src="profile.jpg" alt="Portrait of Kiril Mitev" width="200" height="200">
+</div>
+</div>
 
-    <!-- About Me Section -->
-    <section id="about" class="about-me">
-        <div class="container">
-            <div class="about-content">
-                <img src="images/profilepic.jpg" alt="Profile Picture">
-                <div class="about-text">
-                    <h2>About Me</h2>
-                    <p>Hi! I am <b>Kiril</b>, a Front-End developer, based in Switzerland. I have graduated at ,,Brainster" in Skopje on the Front-End Academy. <br><br>
-                        As a motivated and fast learner with strong organizational and problem solving skills, I am eager to contribute to a dynamic team environment. While I do not have formal work experience, I have developed valuable skills through some projects. <br> I have demonstrated excellent communication, teamwork, and time management abilities while handling leadership roles and participating in group efforts. <br> With a passion for continuous learning, I am confident that my dedication and adaptability will enable me to thrive in any role and quickly acquire the necessary skills to succeed. <br> <br>
-                        <button><a href="CV/Lebenslauf Kiril Mitev.pdf"><h3>Resume</h3></a></button>
-                </div>
-            </div>
-        </div>
-    </section>
+<div class="wrap"><section id="about">
+<h2>About</h2>
+<p>I am an SEO specialist with 18 months of experience working remotely for a UK agency on client websites. My work covers technical audits, on-page optimization, keyword research, link building and monthly reporting. I also build WordPress websites in HTML, CSS, JavaScript and PHP, so I can work directly with developers or make the changes myself.</p>
+<p>I am attending the Programming Academy at Avenga Academy and hold a Front-End Programming certificate from Brainster Academy. I work in English and have basic German. Available from 1 January 2027.</p>
+</section></div>
 
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <h2>My Projects</h2>
-            <div class="project-list">
-                <div class="project-item">
-                    <h3>Street Artist</h3>
-                    <p>Is a project to create web space for every street artist that will allow them to be able to track their income, and to have a place on the web where they can showcase their masterpieces.</p>
-                    <button><a href=" https://kirilmitev0.github.io/SreetArtist/">Website</a></button> <button><a href="https://git.brainster.co/kiril-mitev/kiril-mitev-resume/-/tree/StreetArtist">GitLab</a></button>
-                </div>
-                <div class="project-item">
-                    <h3>Brainster Labs</h3>
-                    <p>Brainster Labs is a project where Brainster students from all academies can upload their projects.</p>
-                    <button><a href="https://kirilmitev0.github.io/Braister-Labs/">Website</a></button> <button><a href="https://git.brainster.co/kiril-mitev/kiril-mitev-resume/-/tree/BrainsterLabs">GitLab</a></button>
-                </div>
-                <div class="project-item">
-                    <h3>My Portfolio</h3>
-                    <p>Portfolio made for representation of my projects and something about me. </p>
-                    <button><a href="https://kirilmitev0.github.io/My-Portfolio/">Website</a></button> <button><a href="https://git.brainster.co/kiril-mitev/kiril-mitev-resume/-/tree/Portfolio">GitLab</a></button>
-                </div>
-            </div>
-        </div>
-    </section>
+<div class="wrap"><section id="skills">
+<h2>Skills</h2>
+<div class="grid">
+<div class="card"><h3>SEO</h3><ul><li>Technical audits and site architecture</li><li>On-page optimization and keyword research</li><li>Core Web Vitals and PageSpeed</li><li>Link building and outreach</li><li>GEO: tracking AI-assistant traffic in GA4</li></ul></div>
+<div class="card"><h3>Tools</h3><ul><li>Google Analytics 4, Search Console</li><li>Ahrefs, SEMrush, Screaming Frog</li><li>SEOTesting, NeuronWriter, Surfer SEO</li><li>Rank Math</li></ul></div>
+<div class="card"><h3>Development</h3><ul><li>Custom WordPress themes and plugins</li><li>HTML5, CSS3/Sass, JavaScript</li><li>PHP, Git/GitHub</li><li>React and TypeScript (basic)</li></ul></div>
+</div>
+</section></div>
 
-    <!-- Footer Section -->
-    <footer id="contact" class="footer">
-        <div class="container">
-            <h3>Contact Me</h3>
-        <p>If you have any questions or would like to get in touch, please feel free to contact me:</p>
-        <ul>
-          <li><i class="fa fa-envelope"></i> kirilmitev334@gmail.com</li>
-          <li><i class="fa fa-phone"></i> +41 76 230 06 78</li>
-          <li><i class="fa fa-map-marker"></i> Basel, Swizerland</li>
-        </ul>
-            <ul class="social-media">
-                <li><a href="https://www.linkedin.com/in/kiril-mitev-87ba072a3/">LinkedIn</a></li>
-                <li><a href="https://git.brainster.co/kiril-mitev/kiril-mitev-resume">GitLab</a></li>
-                <li><a href="https://www.instagram.com/kirilmitev10/">Instagram</a></li>
-                <li><a href="https://www.facebook.com/kiril.mitev.39">Facebook</a></li>
-            </ul>
-            <p>&copy; 2024 Kiril Mitev. All Rights Reserved.</p>
-        </div>
-    </footer>
+<div class="wrap"><section id="work">
+<h2>Featured project</h2>
+<article class="card project">
+<h3>Geoplan Kompani website</h3>
+<p class="meta">WordPress · Design, development, SEO and hosting setup · <a href="https://geoplankompani.mk" target="_blank" rel="noopener">geoplankompani.mk</a></p>
+<p>A website for a land surveying company in Strumica, North Macedonia. It shows their services clearly, helps people find them on Google and makes it easy to call or message them from a phone. I handled everything from design to launch and continue to maintain it.</p>
+<ul>
+<li>GeneratePress child theme and GenerateBlocks, plus custom HTML5, CSS, JavaScript and PHP</li>
+<li>A page for each of 9 services, with required documents, timelines and common questions</li>
+<li>Interactive Leaflet map of the area they cover</li>
+<li>Rank Math, schema markup, Search Console and Google Business Profile</li>
+<li>GA4 that loads only after cookie consent</li>
+<li>Hosting setup, SSL, caching and basic security hardening</li>
+</ul>
+<div class="tags"><span>WordPress</span><span>PHP</span><span>JavaScript</span><span>Schema</span><span>GA4</span><span>Local SEO</span></div>
+</article>
 
-    <script src="index.js"></script>
+<h2 style="margin-top:40px">Experience</h2>
+<ul class="tl">
+<li><div><strong>SEO Specialist</strong>, VisibilitySEO (UK, remote, contract)<br><small>Technical and on-page SEO, keyword research, content briefs, link building, audits and reporting for client websites</small></div><small>Jul 2025 – Jan 2027</small></li>
+<li><div><strong>WordPress Developer Intern</strong>, SyncVR Medical (remote)<br><small>Customized WordPress themes and plugins, fixed front-end bugs, cross-browser testing</small></div><small>Jul 2025 – Feb 2026</small></li>
+</ul>
+
+<h2 style="margin-top:40px">Education</h2>
+<ul class="tl">
+<li><div><strong>Programming Academy</strong>, Avenga Academy (remote)</div><small>2026 – expected 2027</small></li>
+<li><div><strong>Front-End Programming Academy</strong>, Brainster Academy (certificate)</div><small>2023 – 2024</small></li>
+</ul>
+</section></div>
+
+<div class="wrap"><section id="contact">
+<h2>Contact</h2>
+<p>I am looking for an SEO or SEO/WordPress role at a web or digital agency in Basel or remote.</p>
+<p>
+<a href="mailto:kirilmitev334@gmail.com">kirilmitev334@gmail.com</a><br>
+<a href="tel:+41762300678">+41 76 230 06 78</a><br>
+<a href="https://www.linkedin.com/in/mitev-kiril/" target="_blank" rel="noopener">LinkedIn</a> ·
+<a href="https://github.com/kirilmitev0" target="_blank" rel="noopener">GitHub</a>
+</p>
+</section></div>
+</main>
+
+<footer><div class="wrap">© 2026 Kiril Mitev · Basel, Switzerland</div></footer>
 </body>
 </html>
